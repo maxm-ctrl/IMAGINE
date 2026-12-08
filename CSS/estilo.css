@@ -1,0 +1,40 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f7f2e9;color:#38251c}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+button,input,select{font:inherit}
+.cabecalho{background:#40271c;color:white;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo h1{font-size:22px}.logo p{font-size:12px}
+.pesquisa{display:flex;background:white;width:35%}.pesquisa input{width:100%;padding:10px;border:0;min-width:0}.pesquisa button{padding:10px;border:0;background:#eee7dc;cursor:pointer}
+.menu{position:sticky;top:0;z-index:5;background:#543729;color:white;display:flex;justify-content:center;gap:30px;padding:12px}
+.menu a:hover{text-decoration:underline}
+main{width:90%;max-width:1200px;margin:25px auto}
+.banner{display:flex;align-items:center;background:#e8d5bf}
+.banner-texto{width:45%;padding:30px}.banner-texto h2{font-size:30px;margin-bottom:12px}.banner-texto p{line-height:1.5;margin-bottom:15px}
+.banner-texto a,.informacoes-compra button{display:inline-block;background:#40271c;color:white;padding:10px 18px;border:0;cursor:pointer}
+.banner-imagem{width:55%;height:230px}.banner-imagem img{width:100%;height:100%;object-fit:cover}
+.categorias,.destaques{margin-top:30px}.categorias h2,.destaques h2{font-size:22px;margin-bottom:15px}
+.lista-categorias{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.lista-categorias a{background:#eee7dc;padding:18px;text-align:center}
+.lista-livros,.grade-livros{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.livro{position:relative;background:white;border:1px solid #ddd2c5;padding:12px;min-width:0}
+.livro[hidden]{display:none}.livro img{width:100%;height:150px;object-fit:contain;margin-bottom:10px}
+.livro h3{font-size:15px;margin-bottom:5px}.livro p{font-size:13px;color:#777;margin-bottom:8px}.livro strong{display:block;margin-bottom:10px}
+.livro a{display:block;background:#543729;color:white;text-align:center;padding:8px;font-size:13px}
+.pagina-catalogo{display:grid;grid-template-columns:220px 1fr;gap:25px}
+.filtros{background:#eee7dc;padding:18px;height:fit-content}.filtros h2{font-size:17px;margin:15px 0 10px}.filtros h2:first-child{margin-top:0}
+.filtros label{display:block;font-size:14px;margin-bottom:10px}.filtros input{margin-right:6px}
+.titulo-catalogo{margin-bottom:20px}.titulo-catalogo h1{font-size:26px;margin-bottom:7px}.titulo-catalogo p,.organizacao{color:#806c5e}
+.organizacao{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.organizacao select{padding:8px;border:1px solid #d4c3b2;background:white}
+.catalogo-vazio{grid-column:1/-1;padding:30px;text-align:center;color:#806c5e}
+.pagina-produto{min-height:400px}.voltar{display:inline-block;margin-bottom:18px;color:#806c5e}
+.detalhes-produto{display:grid;grid-template-columns:1fr 1fr 1fr;gap:25px;align-items:start}
+.imagens-produto,.informacoes-livro{background:#eee7dc;padding:15px}.imagem-principal{width:100%;height:300px;object-fit:contain}
+.informacoes-compra h1{font-size:24px;margin-bottom:10px}.informacoes-compra>p{margin-bottom:12px}.informacoes-compra h2{font-size:23px;margin:18px 0 10px}
+.estoque{color:#43814c;font-size:14px}.informacoes-compra input{width:65px;padding:8px;margin:12px 0}
+.informacoes-compra button{width:100%;margin-top:10px}.informacoes-livro h2,.descricao-produto h2{font-size:18px;margin-bottom:12px}
+.informacoes-livro ul{list-style:none}.informacoes-livro li{font-size:14px;padding:8px 0;border-bottom:1px solid #d9c9b8}
+.descricao-produto{margin-top:30px;line-height:1.6}.descricao-produto p{color:#665448}
+.selo{display:inline-block;background:#40271c;color:white;padding:4px 9px;font-size:12px;margin-bottom:10px}
+.rodape{background:#40271c;color:white;padding:25px 5%;display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:35px}
+.rodape h2{font-size:20px}.rodape p{font-size:12px;color:#e2d2c2}
+@media(max-width:1000px){.cabecalho{flex-wrap:wrap}.pesquisa{width:45%}.lista-categorias{grid-template-columns:repeat(2,1fr)}.lista-livros,.grade-livros{grid-template-columns:repeat(3,1fr)}.detalhes-produto{grid-template-columns:repeat(2,1fr)}.informacoes-livro{grid-column:span 2}}
+@media(max-width:600px){.cabecalho{flex-direction:column}.pesquisa{width:100%}.menu{gap:15px}.banner{flex-direction:column}.banner-texto,.banner-imagem{width:100%}.banner-imagem{height:180px}.lista-categorias,.lista-livros,.grade-livros{grid-template-columns:repeat(2,1fr)}.pagina-catalogo,.detalhes-produto{grid-template-columns:1fr}.informacoes-livro{grid-column:auto}.rodape{flex-direction:column;text-align:center}.organizacao{gap:10px;flex-wrap:wrap}}
