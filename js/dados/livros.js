@@ -1,6 +1,4 @@
-// DADOS DOS LIVROS
-// Objetos literais (forma mais simples de criar objetos em JavaScript).
-// Aqui ficam só os dados; o comportamento está nas classes (js/classes/livro.js).
+
 const dadosLivros = [
   { id: "1984", titulo: "1984", autor: "George Orwell", preco: 39.90, categoria: "Ficção científica", editora: "Companhia das Letras", paginas: 328, ano: 1949, idioma: "Português", descricao: "Em uma sociedade controlada por um governo totalitário, Winston Smith começa a questionar o mundo em que vive. Um clássico sobre vigilância, liberdade e controle da informação.", capa: "img/1984img.jpg" },
   { id: "dracula", titulo: "Drácula", autor: "Bram Stoker", preco: 44.90, categoria: "Terror e Suspense", editora: "DarkSide Books", paginas: 448, ano: 1897, idioma: "Português", descricao: "Uma das histórias de vampiros mais conhecidas da literatura. A narrativa acompanha acontecimentos misteriosos ligados ao Conde Drácula.", capa: "img/draculaimg.jpg" },

@@ -1,12 +1,9 @@
-// FILTROS DO CATÁLOGO E PÁGINA DE DETALHES
-
 const grade = document.getElementById("grade-catalogo");
 
 if (grade) {
     const livros = [...grade.querySelectorAll(".livro")];
     const parametros = new URLSearchParams(location.search);
     const busca = document.querySelector(".pesquisa input");
-    const ordem = document.getElementById("ordenacao");
     const filtros = document.querySelector(".filtros");
 
     busca.value = parametros.get("busca") || "";
@@ -21,18 +18,6 @@ if (grade) {
         const texto = busca.value.toLowerCase().trim();
         let encontrados = 0;
 
-        livros.sort((a, b) => {
-            if (ordem.value === "nome") return a.dataset.titulo.localeCompare(b.dataset.titulo, "pt-BR");
-            if (ordem.value === "menor-preco") return Number(a.dataset.preco) - Number(b.dataset.preco);
-            if (ordem.value === "maior-preco") return Number(b.dataset.preco) - Number(a.dataset.preco);
-            if (ordem.value === "recentes") {
-                const livroA = dadosLivros.find(l => l.id === a.dataset.id);
-                const livroB = dadosLivros.find(l => l.id === b.dataset.id);
-                return livroB.ano - livroA.ano;
-            }
-            return 0;
-        });
-
         livros.forEach(livro => {
             const preco = Number(livro.dataset.preco);
             const categoriaOk = !categorias.length || categorias.includes(livro.dataset.categoria);
@@ -44,7 +29,6 @@ if (grade) {
             const mostrar = categoriaOk && precoOk && buscaOk;
             livro.hidden = !mostrar;
             if (mostrar) encontrados++;
-            grade.append(livro);
         });
 
         document.getElementById("total-livros").textContent = encontrados + (encontrados === 1 ? " livro encontrado" : " livros encontrados");
@@ -59,7 +43,6 @@ if (grade) {
     }
 
     filtros.addEventListener("change", filtrar);
-    ordem.addEventListener("change", filtrar);
     busca.addEventListener("input", filtrar);
     document.querySelector(".pesquisa").addEventListener("submit", event => {
         event.preventDefault();
@@ -68,7 +51,8 @@ if (grade) {
     filtrar();
 }
 
-// O cartão completo só é montado nesta página, depois de abrir "Detalhar".
+
+// detalhar
 const areaDetalhe = document.getElementById("detalhe-livro");
 
 if (areaDetalhe) {
