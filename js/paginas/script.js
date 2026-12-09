@@ -88,7 +88,7 @@ if (areaDetalhe) {
             </section>
             <section class="descricao-produto"><h2>Descrição</h2><p>${livro.descricao}</p></section>`;
 
-        document.title = "LiraLivros - " + livro.titulo;
+        document.title = "LuminaLivraria - " + livro.titulo;
         document.getElementById("comprar").addEventListener("click", () => {
             const quantidade = Number(document.getElementById("quantidade").value);
             if (!Number.isInteger(quantidade) || quantidade < 1) {
