@@ -7,6 +7,7 @@ button,input,select{font:inherit}
 .pesquisa{display:flex;background:white;width:35%}.pesquisa input{width:100%;padding:10px;border:0;min-width:0}.pesquisa button{padding:10px;border:0;background:#eee7dc;cursor:pointer}
 .menu{position:sticky;top:0;z-index:5;background:#543729;color:white;display:flex;justify-content:center;gap:30px;padding:12px}
 .menu a:hover{text-decoration:underline}
+.visualmente-oculto{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 main{width:90%;max-width:1200px;margin:25px auto}
 .banner{display:flex;align-items:center;background:#e8d5bf}
 .banner-texto{width:45%;padding:30px}.banner-texto h2{font-size:30px;margin-bottom:12px}.banner-texto p{line-height:1.5;margin-bottom:15px}
@@ -21,6 +22,7 @@ main{width:90%;max-width:1200px;margin:25px auto}
 .livro a{display:block;background:#543729;color:white;text-align:center;padding:8px;font-size:13px}
 .pagina-catalogo{display:grid;grid-template-columns:220px 1fr;gap:25px}
 .filtros{background:#eee7dc;padding:18px;height:fit-content}.filtros h2{font-size:17px;margin:15px 0 10px}.filtros h2:first-child{margin-top:0}
+.filtros fieldset{border:0}.filtros fieldset+fieldset{margin-top:18px}.filtros legend{font-size:17px;font-weight:bold;margin-bottom:10px}
 .filtros label{display:block;font-size:14px;margin-bottom:10px}.filtros input{margin-right:6px}
 .titulo-catalogo{margin-bottom:20px}.titulo-catalogo h1{font-size:26px;margin-bottom:7px}.titulo-catalogo p,.organizacao{color:#806c5e}
 .organizacao{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.organizacao select{padding:8px;border:1px solid #d4c3b2;background:white}
